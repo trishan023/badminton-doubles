@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="we-root">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Badminton</title>
+<meta name="description" content="Scorekeeper for four friends playing badminton doubles. Works offline on one phone.">
+<meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1A17" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Badminton">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="we/index.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="root"></div>
+<div class="we-scrim" id="scrim" hidden></div>
+<div class="we-sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="we-sheet__grabber" aria-hidden="true"></div>
+  <h2 class="we-sheet__title" id="sheet-title"></h2>
+  <p id="sheet-body"></p>
+  <div class="we-sheet__actions" id="sheet-actions"></div>
+</div>
+<script src="rules.js"></script>
+<script src="we/toast.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

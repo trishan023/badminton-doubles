@@ -1,0 +1,13 @@
+{
+  "name": "badminton-doubles",
+  "private": true,
+  "description": "Badminton: a scorekeeper for four friends playing doubles. Offline, one phone.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "e2e": "playwright test",
+    "serve": "python3 -m http.server 8951 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.59.1"
+  }
+}
